@@ -2,9 +2,11 @@
 
 App de Android **no oficial** que usa la API de Telegram, hecha a partir de [Telegram para Android](https://github.com/TelegramMessenger/Telegram-Android) 13.5.0. No tiene relación con Telegram.
 
-Agrega una cosa: **Filtros**. En cada canal de alertas de [OfertasShark](https://www.ofertasshark.cl) eliges cuáles suenan, según descuento, precio, tienda o palabras. Las demás llegan sin sonido o no se notifican. El filtro funciona en el teléfono: no nos envía tus mensajes, tu número ni tus filtros.
+Agrega una cosa: **Filtros**. En cada canal de alertas de [OfertasShark](https://www.ofertasshark.cl) eliges cuáles suenan, según descuento, precio, tienda o palabras. Las demás llegan sin sonido o no se notifican. El filtro funciona en tu celular: no nos envía tus mensajes, tu número ni tus filtros.
 
 **Descargar:** el archivo `.apk` de [la última versión](https://github.com/v-dev-cl/ofertasshark-chat/releases/latest). Necesita Android 6 o más nuevo, 64 bits y servicios de Google.
+
+**Cómo instalarla y configurarla:** [la guía](GUIA.md).
 
 **Un problema o una sugerencia:** abre un [issue](https://github.com/v-dev-cl/ofertasshark-chat/issues).
 
