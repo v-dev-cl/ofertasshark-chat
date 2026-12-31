@@ -351,6 +351,7 @@ public class PushListenerController {
                         topicId = custom.getInt("topic_id");
                     }
                     FileLog.d( "recived push notification {"+ loc_key+ "} chatId " + chat_id + " custom topicId " + topicId);
+                    cl.ofertasshark.chat.notify.TestLog.decoded(currentAccount, loc_key, json, custom, dialogId); // OfertasShark
                     if (custom.has("encryption_id")) {
                         dialogId = DialogObject.makeEncryptedDialogId(custom.getInt("encryption_id"));
                     }

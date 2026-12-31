@@ -779,9 +779,7 @@ public class ThemeActivity extends BaseFragment implements NotificationCenter.No
             chatListRow = rowCount++;
             chatListInfoRow = rowCount++;
 
-            appIconHeaderRow = rowCount++;
-            appIconSelectorRow = rowCount++;
-            appIconShadowRow = rowCount++;
+            // OfertasShark: no choice of app icons, they show Telegram's logo
 
             swipeGestureHeaderRow = rowCount++;
             swipeGestureRow = rowCount++;

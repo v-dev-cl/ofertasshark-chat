@@ -22,12 +22,18 @@ public class GcmPushListenerService extends FirebaseMessagingService {
         String from = message.getFrom();
         Map<String, String> data = message.getData();
         long time = message.getSentTime();
+        cl.ofertasshark.chat.notify.TestLog.push(message); // OfertasShark
 
         if (BuildVars.LOGS_ENABLED) {
             FileLog.d("FCM received data: " + data + " from: " + from);
         }
 
         PushListenerController.processRemoteMessage(PushListenerController.PUSH_TYPE_FIREBASE, data.get("p"), time);
+    }
+
+    @Override
+    public void onDeletedMessages() { // OfertasShark
+        cl.ofertasshark.chat.notify.TestLog.pushesDeleted();
     }
 
     @Override

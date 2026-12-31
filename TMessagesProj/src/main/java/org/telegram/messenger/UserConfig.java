@@ -460,6 +460,7 @@ public class UserConfig extends BaseController {
     }
 
     public void clearConfig() {
+        cl.ofertasshark.chat.filter.UnseenMatches.forgetAll(currentAccount); // OfertasShark: every logout comes here
         getPreferences().edit().clear().apply();
 
         sharingMyLocationUntil = 0;

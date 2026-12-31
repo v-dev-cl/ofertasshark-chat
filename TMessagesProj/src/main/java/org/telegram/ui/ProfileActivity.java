@@ -680,6 +680,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
     private int usernameRow;
     private int notificationsDividerRow;
     private int notificationsRow;
+    private int sharkFiltersRow; // OfertasShark
     private int bizHoursRow;
     private int bizLocationRow;
     private int notificationsSimpleRow;
@@ -4891,6 +4892,9 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
                 showDialog(AlertsCreator.createTTLAlert(getParentActivity(), currentEncryptedChat, resourcesProvider).create());
             } else if (position == notificationsRow) {
                 onNotificationsClicked(false, x, y, view);
+
+            } else if (position == sharkFiltersRow) { // OfertasShark
+                presentFragment(new cl.ofertasshark.chat.ui.FiltersActivity(-chatId));
 
             } else if (position == unblockRow) {
                 getMessagesController().unblockPeer(userId);
@@ -10450,6 +10454,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
         }
 
         updateProfileData(true);
+        updateNotifications(false); // OfertasShark: "Filtros" can unmute the channel
         fixLayout();
         if (nameTextView != null) {
             setParentActivityTitle(nameTextView.getText());
@@ -11571,6 +11576,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
         notificationsDividerRow = -1;
         reportDividerRow = -1;
         notificationsRow = -1;
+        sharkFiltersRow = -1; // OfertasShark
         bizLocationRow = -1;
         bizHoursRow = -1;
         infoSectionRow = -1;
@@ -11938,6 +11944,9 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
                     notificationsDividerRow = rowCount++;
                 }
                 notificationsRow = rowCount++;
+            }
+            if (ChatObject.isChannel(currentChat) && !currentChat.megagroup) { // OfertasShark
+                sharkFiltersRow = rowCount++;
             }
             if (rowCount > 0) {
                 infoSectionRow = rowCount++;
@@ -14580,6 +14589,8 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
                             value = LocaleController.formatTTLString(encryptedChat.ttl);
                         }
                         textCell.setTextAndValue(LocaleController.getString(R.string.MessageLifetime), value, false, false);
+                    } else if (position == sharkFiltersRow) { // OfertasShark
+                        textCell.setTextAndValue(cl.ofertasshark.chat.ui.FiltersActivity.TITLE, cl.ofertasshark.chat.ui.FiltersActivity.rowValue(currentAccount, -chatId), false);
                     } else if (position == unblockRow) {
                         textCell.setText(LocaleController.getString(R.string.Unblock), false);
                         textCell.setColors(-1, Theme.key_text_RedRegular);
@@ -14832,7 +14843,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
                             val = String.format(Locale.US, LocaleController.getPluralString("NotificationTopicExceptionsDesctription", notificationsExceptionTopics.size()), val, notificationsExceptionTopics.size());
                         }
                         checkCell.setAnimationsEnabled(fragmentOpened);
-                        checkCell.setTextAndValueAndCheck(LocaleController.getString(R.string.Notifications), val, enabled, botAppRow >= 0);
+                        checkCell.setTextAndValueAndCheck(LocaleController.getString(R.string.Notifications), val, enabled, botAppRow >= 0 || sharkFiltersRow >= 0); // OfertasShark
                     }
                     break;
                 case VIEW_TYPE_SHADOW:
@@ -15231,6 +15242,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
                     position == addToContactsRow || position == liteModeRow || position == premiumGiftingRow || position == businessRow ||
                     position == botStarsBalanceRow || position == botTonBalanceRow || position == channelBalanceRow || position == botPermissionLocation ||
                     position == botPermissionBiometry || position == botPermissionEmojiStatus || position == tonRow
+                    || position == sharkFiltersRow // OfertasShark
             ) {
                 return VIEW_TYPE_TEXT;
             } else if (position == notificationsDividerRow) {
@@ -16589,6 +16601,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
             put(++pointer, notificationsDividerRow, sparseIntArray);
             put(++pointer, reportDividerRow, sparseIntArray);
             put(++pointer, notificationsRow, sparseIntArray);
+            put(++pointer, sharkFiltersRow, sparseIntArray); // OfertasShark
             put(++pointer, infoSectionRow, sparseIntArray);
             put(++pointer, affiliateRow, sparseIntArray);
             put(++pointer, infoAffiliateRow, sparseIntArray);

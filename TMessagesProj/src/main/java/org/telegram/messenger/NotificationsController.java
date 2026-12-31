@@ -66,6 +66,10 @@ import androidx.core.graphics.drawable.IconCompat;
 
 import com.google.common.collect.Lists;
 
+import cl.ofertasshark.chat.notify.AlertNotifications; // OfertasShark
+import cl.ofertasshark.chat.notify.RingDecider; // OfertasShark
+import cl.ofertasshark.chat.notify.TestLog; // OfertasShark
+
 import org.telegram.messenger.support.LongSparseIntArray;
 import org.telegram.messenger.utils.tlutils.TLKeyboardHelper;
 import org.telegram.messenger.utils.tlutils.TlUtils;
@@ -146,6 +150,13 @@ public class NotificationsController extends BaseController implements Notificat
     public boolean showBadgeMuted;
     public boolean showBadgeMessages;
 
+    private final AlertNotifications shark; // OfertasShark
+    private boolean sharkRefreshPosted; // OfertasShark
+    private final Runnable sharkRefresh = () -> { // OfertasShark
+        sharkRefreshPosted = false;
+        showOrUpdateNotification(false);
+    };
+
     private Runnable notificationDelayRunnable;
     private PowerManager.WakeLock notificationDelayWakelock;
 
@@ -201,8 +212,13 @@ public class NotificationsController extends BaseController implements Notificat
         return localInstance;
     }
 
+    public AlertNotifications getShark() { // OfertasShark
+        return shark;
+    }
+
     public NotificationsController(int instance) {
         super(instance);
+        shark = new AlertNotifications(currentAccount); // OfertasShark
         notificationId = currentAccount + 1;
         notificationGroup = "messages" + (currentAccount == 0 ? "" : currentAccount);
         SharedPreferences preferences = getAccountInstance().getNotificationsSettings();
@@ -453,6 +469,8 @@ public class NotificationsController extends BaseController implements Notificat
             lastWearNotifiedMessageId.clear();
             openedInBubbleDialogs.clear();
             delayedPushMessages.clear();
+            cancelSharkRefresh(); // OfertasShark
+            shark.clear(); // OfertasShark
             notifyCheck = false;
             lastBadgeCount = 0;
             try {
@@ -1118,6 +1136,7 @@ public class NotificationsController extends BaseController implements Notificat
             }
         }
 
+        shark.onNewMessages(messageObjects, isFcm); // OfertasShark
         if (messageObjects.isEmpty()) {
             if (countDownLatch != null) {
                 countDownLatch.countDown();
@@ -1251,8 +1270,9 @@ public class NotificationsController extends BaseController implements Notificat
                 long originalDialogId = dialogId;
                 long topicId = MessageObject.getTopicId(currentAccount, messageObject.messageOwner, getMessagesController().isForum(messageObject));
                 if (dialogId == openedDialogId && ApplicationLoader.isScreenOn && !messageObject.isStoryReactionPush && !messageObject.isOauthPush) {
-                    if (!isFcm) {
+                    if (!isFcm && !shark.isSilent(messageObject)) { // OfertasShark
                         playInChatSound();
+                        shark.onChatSound(messageObject); // OfertasShark
                     }
                     if (BuildVars.LOGS_ENABLED) {
                         FileLog.d("skipped message because chat is already opened (openedDialogId = " + openedDialogId + ")");
@@ -1354,8 +1374,8 @@ public class NotificationsController extends BaseController implements Notificat
                     if (BuildVars.LOGS_ENABLED) {
                         FileLog.d("NotificationsController processNewMessages: edited branch, showOrUpdateNotification " + notifyCheck);
                     }
-                    delayedPushMessages.clear();
                     showOrUpdateNotification(notifyCheck);
+                    delayedPushMessages.clear(); // OfertasShark: after showing, beforeShow reads it
                 } else if (added) {
                     if (BuildVars.LOGS_ENABLED) {
                         FileLog.d("NotificationsController processNewMessages: added branch");
@@ -1406,11 +1426,11 @@ public class NotificationsController extends BaseController implements Notificat
                         pushDialogs.put(dialog_id, newCount);
                     }
                     if (old_unread_count != total_unread_count || storiesUpdated) {
-                        delayedPushMessages.clear();
                         if (BuildVars.LOGS_ENABLED) {
                             FileLog.d("NotificationsController processNewMessages: added branch: " + notifyCheck);
                         }
                         showOrUpdateNotification(notifyCheck);
+                        delayedPushMessages.clear(); // OfertasShark: after showing, as above
                         int pushDialogsCount = pushDialogs.size();
                         AndroidUtilities.runOnUIThread(() -> {
                             NotificationCenter.getGlobalInstance().postNotificationName(NotificationCenter.notificationsCountUpdated, currentAccount);
@@ -1453,6 +1473,7 @@ public class NotificationsController extends BaseController implements Notificat
         ArrayList<MessageObject> popupArrayToRemove = new ArrayList<>();
         notificationsQueue.postRunnable(() -> {
             int old_unread_count = total_unread_count;
+            final boolean onlyDropped = shark.onlyDroppedAlerts(dialogsToUpdate, pushDialogs, pushMessages); // OfertasShark
             SharedPreferences preferences = getAccountInstance().getNotificationsSettings();
             for (int b = 0; b < dialogsToUpdate.size(); b++) {
                 long dialogId = dialogsToUpdate.keyAt(b);
@@ -1558,8 +1579,10 @@ public class NotificationsController extends BaseController implements Notificat
             }
             if (old_unread_count != total_unread_count) {
                 if (!notifyCheck) {
-                    delayedPushMessages.clear();
-                    showOrUpdateNotification(notifyCheck);
+                    if (!onlyDropped || total_unread_count < old_unread_count) { // OfertasShark
+                        delayedPushMessages.clear();
+                        showOrUpdateNotification(notifyCheck);
+                    }
                 } else {
                     scheduleNotificationDelay(lastOnlineFromOtherDevice > getConnectionsManager().getCurrentTime());
                 }
@@ -1614,6 +1637,7 @@ public class NotificationsController extends BaseController implements Notificat
                         continue;
                     }
                     MessageObject messageObject = new MessageObject(currentAccount, message, false, false);
+                    if (!shark.keepOnReload(messageObject)) continue; // OfertasShark
                     if (isPersonalMessage(messageObject)) {
                         personalCount++;
                     }
@@ -1684,6 +1708,7 @@ public class NotificationsController extends BaseController implements Notificat
             if (push != null) {
                 for (int a = 0; a < push.size(); a++) {
                     MessageObject messageObject = push.get(a);
+                    if (shark.isSecondCopy(messageObject, pushMessages) || !shark.keepOnReload(messageObject)) continue; // OfertasShark
                     int mid = messageObject.getId();
                     if (pushMessagesDict.indexOfKey(mid) >= 0) {
                         continue;
@@ -1781,6 +1806,7 @@ public class NotificationsController extends BaseController implements Notificat
                 NotificationCenter.getGlobalInstance().postNotificationName(NotificationCenter.notificationsCountUpdated, currentAccount);
                 getNotificationCenter().postNotificationName(NotificationCenter.dialogsUnreadCounterChanged, pushDialogsCount);
             });
+            shark.onReloaded(pushMessages); // OfertasShark
             showOrUpdateNotification(SystemClock.elapsedRealtime() / 1000 < 60);
 
             if (showBadgeNumber) {
@@ -3360,6 +3386,7 @@ public class NotificationsController extends BaseController implements Notificat
 
     private void dismissNotification() {
         FileLog.d("NotificationsController dismissNotification");
+        TestLog.dismissed(currentAccount); // OfertasShark
         try {
             notificationManager.cancel(notificationId);
             pushMessages.clear();
@@ -3462,6 +3489,7 @@ public class NotificationsController extends BaseController implements Notificat
             notificationDelayWakelock.acquire(10000);
             notificationsQueue.cancelRunnable(notificationDelayRunnable);
             notificationsQueue.postRunnable(notificationDelayRunnable, (onlineReason ? 3 * 1000 : 1000));
+            shark.onDelay(pushMessages, onlineReason ? 3 * 1000 : 1000); // OfertasShark
         } catch (Exception e) {
             FileLog.e(e);
             showOrUpdateNotification(notifyCheck);
@@ -4177,7 +4205,30 @@ public class NotificationsController extends BaseController implements Notificat
         return channelId;
     }
 
-    private void showOrUpdateNotification(boolean notifyAboutLast) {
+    private void showOrUpdateNotification(boolean notifyAboutLast) { // OfertasShark
+        final RingDecider.Show show = shark.beforeShow(pushMessages, delayedPushMessages, notifyAboutLast);
+        try {
+            if (show != RingDecider.Show.LATER) {
+                cancelSharkRefresh();
+                showTelegramNotification(notifyAboutLast || show == RingDecider.Show.RING_WAITING);
+            }
+        } finally {
+            final long wait = shark.afterShow(pushMessages, sharkRefreshPosted);
+            if (wait > 0) {
+                cancelSharkRefresh();
+                sharkRefreshPosted = notificationsQueue.postRunnable(sharkRefresh, wait);
+            }
+        }
+    }
+
+    private void cancelSharkRefresh() { // OfertasShark
+        if (sharkRefreshPosted) {
+            sharkRefreshPosted = false;
+            notificationsQueue.cancelRunnable(sharkRefresh);
+        }
+    }
+
+    private void showTelegramNotification(boolean notifyAboutLast) { // OfertasShark: was showOrUpdateNotification
         if (!getUserConfig().isClientActivated() || pushMessages.isEmpty() && storyPushMessages.isEmpty() || !SharedConfig.showNotificationsForAllAccounts && currentAccount != UserConfig.selectedAccount) {
             dismissNotification();
             return;
@@ -4837,6 +4888,7 @@ public class NotificationsController extends BaseController implements Notificat
                 }
             }
             showExtraNotifications(mBuilder, detailText, dialog_id, topicId, chatName, vibrationPattern, ledColor, sound, configImportance, isDefault, isInApp, notifyDisabled, chatType);
+            TestLog.shown(currentAccount, lastMessageObject, !notifyDisabled, pushMessages); // OfertasShark
             scheduleNotificationRepeat();
         } catch (Exception e) {
             FileLog.e(e);
@@ -4844,7 +4896,7 @@ public class NotificationsController extends BaseController implements Notificat
     }
 
     private boolean isSilentMessage(MessageObject messageObject) {
-        return messageObject.messageOwner.silent || messageObject.isReactionPush;
+        return messageObject.messageOwner.silent || messageObject.isReactionPush || shark.isSilent(messageObject); // OfertasShark
     }
 
     @SuppressLint("NewApi")

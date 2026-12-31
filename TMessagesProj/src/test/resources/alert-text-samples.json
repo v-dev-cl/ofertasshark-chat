@@ -1,0 +1,650 @@
+[
+  {
+    "id": "new-product-not-offer-with-conditional-price-error#newProductNotOfferWithConditionalPriceError",
+    "text": "✅ CRank 💥 https://www.jumbo.cl Cuisine & Co Atún Lomitos En Aceite 104 G Drenado. 🔎 | 🦈 \nVendedor Jumbo Chile\n\n$129.990\n$129.990 (0%)    \n\n 🔀 (req. 2) $49.990 (61,54%) \nPRODUCTO",
+    "store": "https://www.jumbo.cl",
+    "marketplace": false,
+    "price": 49990,
+    "discountPct": 61.54
+  },
+  {
+    "id": "new-product-not-offer-without-conditional-price#newProductNotOfferWithoutConditionalPrice",
+    "text": "😴 DRank https://www.jumbo.cl Cuisine & Co Atún Lomitos En Aceite 104 G Drenado. 🔎 | 🦈 \nVendedor Jumbo Chile\n\n$1.199\n$1.199 (0%)    \n\nPRODUCTO",
+    "store": "https://www.jumbo.cl",
+    "marketplace": false,
+    "price": 1199,
+    "discountPct": 0
+  },
+  {
+    "id": "new-product-offer-falabella-re-listed.fixture#newProductOfferFalabellaReListedFixture",
+    "text": "🔥 SRank 💥 Falabella Cherokee Parka Coral Metalizado Niña Talla 2. 🔎 | 🦈 \n\n$14.990\n   $990 (93.4%)    \n\nCATEGORÍA / PRODUCTO",
+    "store": "Falabella",
+    "marketplace": false,
+    "price": 990,
+    "discountPct": 93.4
+  },
+  {
+    "id": "product-adidas-offer-prev-best-price-error.fixture#productAdidasOfferPrevBestPriceErrorFixture",
+    "text": "✅ CRank Adidas Yeezy Slide Adults. 🔎 | 🦈 \n\n$54.990 -> $27.495 (50%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n16/05/2022 $54.990\n16/05/2022 $599,99\n05/03/2022 $15.000",
+    "store": "Adidas",
+    "marketplace": false,
+    "price": 27495,
+    "discountPct": 50
+  },
+  {
+    "id": "product-amazon-us-decimals.fixture#productAmazonUsDecimalsFixture",
+    "text": "✅ CRank 💥 Amazon USA Invicta Men'S Pro Diver Automatic Watch 🔎 | 🦈 \n\nU$175.91 -> U$70.89 (59,7%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n15/10/2025 U$175.91\n13/10/2025 U$132.89\n12/10/2025 U$134.68",
+    "store": "Amazon USA",
+    "marketplace": false,
+    "price": null,
+    "discountPct": 59.7
+  },
+  {
+    "id": "product-bold-multiproduct-children.fixture#productBoldMultiproductChildrenFixture",
+    "text": "😴 DRank Bold Jordan Zapatilla Air 1 Low Se Grey/Black/University Blue. 🔎 | 🦈 \n\n$109.990\n$109.990 (0%)    \n\nPRODUCTO (3)",
+    "store": "Bold",
+    "marketplace": false,
+    "price": 109990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-bold-multiproduct-reslisted.fixture#productBoldMultiproductReslistedFixture",
+    "text": "😴 DRank Bold Adidas Zapatilla Yeezy Boost 350 V2 'Bone'. 🔎 | 🦈 \n\n$189.990\n$189.990 (0%)    \n\nPRODUCTO (8)",
+    "store": "Bold",
+    "marketplace": false,
+    "price": 189990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-current-price-offer-re-listed-hites.fixture#productCurrentPriceOfferReListedHitesFixture",
+    "text": "🅱️ BRank 💥 Hites Azhome Quilt Turquia 2p / 2 Plazas. 🔎 | 🦈 \n\n$62.990\n$16.990 (73.03%)    \n\nCATEGORÍA / PRODUCTO",
+    "store": "Hites",
+    "marketplace": false,
+    "price": 16990,
+    "discountPct": 73.03
+  },
+  {
+    "id": "product-entel-offer-a-b-a.fixture#productEntelOfferABAFixture",
+    "text": "😴 DRank 💥 Entel Samsung Galaxy S22 Ultra 5g 128gb Seminuevo. 🔎 | 🦈 \n\n$454.990 -> $229.990 (49,45%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n20/07/2023 $454.990\n05/07/2023 $229.990\n23/02/2023 $815.760",
+    "store": "Entel",
+    "marketplace": false,
+    "price": 229990,
+    "discountPct": 49.45
+  },
+  {
+    "id": "product-fake-offer-falabella-seller-mtc.fixture#productFakeOfferFalabellaSellerMtcFixture",
+    "text": "🚨 ARank 💥 Falabella ⚠️ Bridgestone Neumático 205/65 R16 Turanza T001 95w. 🔎 | 🦈 \nVendedor MTC NEUMÁTICOS\n\n$1.000.000 -> $148.990 (85,1%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n18/07/2022 $1.000.000",
+    "store": "Falabella",
+    "marketplace": true,
+    "price": 148990,
+    "discountPct": 85.1
+  },
+  {
+    "id": "product-fake-offer-killstore.fixture#productFakeOfferKillstoreFixture",
+    "text": "😴 DRank 💥 Killstore Nanlite Barndoor Y Grilla Para Pavotube Ii 15x. 🔎 | 🦈 \nVendedor Killstore SPA\n\n$69.990 -> $59.492 (15%)    \nPRODUCTO / ATC (1)\n  \nPrecio histórico 📉    \n21/11/2022 $69.990\n21/11/2022 $899.100\n21/11/2022 $59.491",
+    "store": "Killstore",
+    "marketplace": false,
+    "price": 59492,
+    "discountPct": 15
+  },
+  {
+    "id": "product-fake-offer-ml-seller-mtc-pivot-price.fixture#productFakeOfferMlSellerMtcPivotPriceFixture",
+    "text": "😴 DRank Mercado Libre Set 4 Neumáticos 225/45 R17 Firestone Roadhawk 94w. 🔎 | 🦈 \nVendedor MTC Neumaticos\n\n$886.196 -> $455.960 (48,55%)    \nCATEGORÍA / PRODUCTO (3)\n  \nPrecio histórico 📉    \n19/08/2022 $886.196\n10/08/2022 $3.000.000\n05/08/2022 $479.960",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 455960,
+    "discountPct": 48.55
+  },
+  {
+    "id": "product-fake-offer-preunic-cl.fixture#productFakeOfferPreunicClFixture",
+    "text": "🔥 SRank Preunic Wet N Wild Labial Líquido Mega Last Lock 'N' Shine Lip Color + Gloss Pinky Promise. 🔎 | 🦈 \n\n$899.900 -> $8.999 (99%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n03/03/2025 $899.900\n30/01/2025 $8.999\n23/01/2025 $7.649",
+    "store": "Preunic",
+    "marketplace": false,
+    "price": 8999,
+    "discountPct": 99
+  },
+  {
+    "id": "product-fake-offer-preunic-cl.fixture#productFakeOfferPreunicWithCardPrice",
+    "text": "🔥 SRank 💥 Preunic Lactovit Jabón Liquido Lactourea Reparador 700 Ml. 🔎 | 🦈 \n\n$419.900 -> $4.199\n$289.731 -> $2.897 (99%)  💳  \nPRODUCTO \n  \nPrecio histórico 📉    \n06/03/2025 $289.731\n05/03/2025 $2.897\n27/02/2025 $2.897",
+    "store": "Preunic",
+    "marketplace": false,
+    "price": 2897,
+    "discountPct": 99
+  },
+  {
+    "id": "product-fake-pivot-offer-paris.fixture#productFakePivotOfferParisFixture",
+    "text": "😴 DRank 💥 Paris ⚠️ Cooler Coleman Chiller Ocean 15,1l 16qt. 🔎 | 🦈 \n\n$38.990 -> $34.990 (10,26%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n30/12/2022 $38.990\n29/12/2022 $999.998",
+    "store": "Paris",
+    "marketplace": true,
+    "price": 34990,
+    "discountPct": 10.26
+  },
+  {
+    "id": "product-falabella-marketplace-re-listing-new-product.fixture#productFalabellaMarketplaceReListingNewProductFixture",
+    "text": "🔥 SRank 💥 Falabella ⚠️ Total Tools Pesa Balanza Digital Con Brazo Hasta 100 Kilos Tesa31001. 🔎 | 🦈 \nVendedor Maxitools\n\n$1.000.000\n   $60.500 (93.95%)    \n\nCATEGORÍA / PRODUCTO",
+    "store": "Falabella",
+    "marketplace": true,
+    "price": 60500,
+    "discountPct": 93.95
+  },
+  {
+    "id": "product-lider-supermarket-new-conditional-price.fixture#productLiderSupermarketNewConditionalPriceFixture",
+    "text": "🚨 ARank Lider Supermercado Palta Hass Malla, 700 G. 🔎 | 🦈 \n\n$2.790 -> $2.750 (1,43%)    \n$2.790 🔀 (req. 2) $300 (89,25%) \nPRODUCTO (1)\n  \nPrecio histórico 📉    \n12/01/2023 $2.790\n12/01/2023 $2.750\n12/01/2023 $2.750",
+    "store": "Lider Supermercado",
+    "marketplace": false,
+    "price": 300,
+    "discountPct": 89.25
+  },
+  {
+    "id": "product-mercadolibre-fake-offer-contrapunto.fixture#productMercadolibreFakeOfferContrapuntoFixture",
+    "text": "🔥 SRank 💥 Mercado Libre Taschen Libro Ba - Case Study House. 🔎 | 🦈 \nVendedor Contrapunto\n\n$1.018.990 -> $18.990 (98,14%)    \nPRODUCTO (22)\n  \nPrecio histórico 📉    \n06/04/2022 $1.018.990\n28/03/2022 $1.500.000",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 18990,
+    "discountPct": 98.14
+  },
+  {
+    "id": "product-missing-offer-falabella-mk.fixture#productMissingOfferFalabellaMkFixture",
+    "text": "🚨 ARank 💥 Falabella ⚠️ Avera Cava Vinos Eléctrica Ev12 Enfriador De 12 Botellas. 🔎 | 🦈 \nVendedor AMAREM\n\n$249.990 -> $175.990 -> $34.999 (86%)  \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n11/04/2024 $175.990\n10/04/2024 $249.990\n27/02/2024 $185.990",
+    "store": "Falabella",
+    "marketplace": true,
+    "price": 34999,
+    "discountPct": 86
+  },
+  {
+    "id": "product-missing-offer-la-polar.fixture#productMissingOfferLaPolarFixture",
+    "text": "🅱️ BRank 💥 La Polar Master-G Led 24\" Mgs2408x Smart Tv Hd. 🔎 | 🦈 \n\n$219.990 -> $49.990 (77,28%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n05/01/2023 $219.990\n07/12/2022 $109.990\n30/11/2022 $99.990",
+    "store": "La Polar",
+    "marketplace": false,
+    "price": 49990,
+    "discountPct": 77.28
+  },
+  {
+    "id": "product-missing-offer-tienda-cmr.fixture#productMissingOfferTiendaCmrFixture",
+    "text": "🔥 SRank 💥 CMR Puntos Generico Trotadora Caminadora Deportiva Electrico Fitness 2 Hp 120 Kg. 🔎 | 🦈 \n\n140.000 (pts) -> 11.500 (pts) (91,79%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n30/04/2024 140.000 (pts)\n23/04/2024 120.000 (pts)\n01/03/2024 140.000 (pts)",
+    "store": "CMR Puntos",
+    "marketplace": false,
+    "price": null,
+    "discountPct": 91.79
+  },
+  {
+    "id": "product-ml-deny-too-many-same-pivot-price.fixture#productMlDenyTooManySamePivotPriceFixture",
+    "text": "😴 DRank Mercado Libre 📦⚡ Apple Ipad (9ª Generación) 10.2\" Wi-Fi 64gb - Color Plata. 🔎 | 🦈 \n\n$379.990 -> $319.990 (15,79%)    \nPRODUCTO (1230)\n  \nPrecio histórico 📉    \n04/07/2023 $379.990\n03/07/2023 $319.990\n03/07/2023 $319.990",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 319990,
+    "discountPct": 15.79
+  },
+  {
+    "id": "product-ml-epypsa-fake-pivot-price.fixture#productMlEpypsaFakePivotPriceFixture",
+    "text": "😴 DRank Mercado Libre Blacksmith Kit 2 Un Seguro Tuerca Rueda 33mm Para Camion. 🔎 | 🦈 \nVendedor Implementos Epysa\n\n$10.490 -> $10.175 (3%)    \nPRODUCTO (11)\n  \nPrecio histórico 📉    \n15/03/2023 $10.490\n15/03/2023 $224.990\n07/02/2023 $10.490",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 10175,
+    "discountPct": 3
+  },
+  {
+    "id": "product-new-listing.fixture#productNewListingFixture",
+    "text": "😴 DRank Nike Snkrs Air Jordan 5 Retro Talla: 11,5 - Color:. 🔎 | 🦈 \nVendedor Nike Chile\n\n$179.990\n$179.990 (0%)    \n\nPRODUCTO / ATC (1)",
+    "store": "Nike",
+    "marketplace": false,
+    "price": 179990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-new-stock.fixture#productNewStockFixture",
+    "text": "😴 DRank Nike Snkrs Air Jordan 5 Retro Talla: 11,5 - Color:. 🔎 | 🦈 \nVendedor Nike Chile\n\n$179.990\n$179.990 (0%)    \n\nPRODUCTO / ATC (5)",
+    "store": "Nike",
+    "marketplace": false,
+    "price": 179990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-nike-multiproduct-children.fixture#productNikeMultiproductChildrenFixture",
+    "text": "😴 DRank Nike Snkrs Jordan 4 Retro Red Thunder. 🔎 | 🦈 \nVendedor Nike Chile\n\n$179.990\n$179.990 (0%)    \n\nPRODUCTO / ATC (1)",
+    "store": "Nike",
+    "marketplace": false,
+    "price": 179990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-not-offer-dafiti-fake-price.fixture#productNotOfferDafitiFakePriceFixture",
+    "text": "🔥 SRank 💥 Dafiti Flores Pack Sosten Algodón Rubor. 🔎 | 🦈 \n\n$149.900 -> $14.990\n$104.900 -> $10.490 (90%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n03/03/2022 $104.900\n28/02/2022 $10.490\n07/02/2022 $11.990",
+    "store": "Dafiti",
+    "marketplace": false,
+    "price": 10490,
+    "discountPct": 90
+  },
+  {
+    "id": "product-not-offer-fake-price-paris-marketplace.fixture#productNotOfferFakePriceParisMarketplaceFixture",
+    "text": "🔥 SRank 💥 Paris ⚠️ Amazon Tablet Fire Hd 8 2020 Kfonwi 8 64gb Black Con 2gb. 🔎 | 🦈 \n\n$9.999.999 -> $129.990 (98,7%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n02/02/2022 $9.999.999",
+    "store": "Paris",
+    "marketplace": true,
+    "price": 129990,
+    "discountPct": 98.7
+  },
+  {
+    "id": "product-not-offer-fake-price.fixture#productNotOfferFakePriceFixture",
+    "text": "🔥 SRank 💥 Spalding Zapatilla Man Storm Ii. 🔎 \n\n$10.130.000.041 -> $13.990 (100%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n14/09/2021 $10.130.000.041\n06/07/2021 $13.990",
+    "store": "Spalding",
+    "marketplace": false,
+    "price": 13990,
+    "discountPct": 100
+  },
+  {
+    "id": "product-not-offer-fazil-farmacia-amiga.fixture#productNotOfferFazilFarmaciaAmigaFixture",
+    "text": "🚨 ARank 💥 Fazil App Easy Life Vitamina C Efervescente 1gr 20 Tabletas 🔎 | 🦈 \nVendedor Farmacia Amiga\n\n$21.990 -> $3.990 (81,86%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n04/03/2022 $21.990",
+    "store": "Fazil App",
+    "marketplace": false,
+    "price": 3990,
+    "discountPct": 81.86
+  },
+  {
+    "id": "product-not-offer-lider-supermercado.fixture#productNotOfferLiderSupermercadoFixture",
+    "text": "🔥 SRank 💥 Lider Supermercado Emporio La Rosa Helado Frambuesa Cobertura Chocolate 210 G. 🔎 | 🦈 \n\n$882.000 -> $4.200 -> $3.490 (99.6%)  \nPRODUCTO \n  \nPrecio histórico 📉    \n13/06/2022 $4.200\n10/06/2022 $882.000\n08/06/2022 $837.900",
+    "store": "Lider Supermercado",
+    "marketplace": false,
+    "price": 3490,
+    "discountPct": 99.6
+  },
+  {
+    "id": "product-not-offer-linio-mkp.fixture#productNotOfferLinioMkpFixture",
+    "text": "✅ CRank Linio ⚠️ Kingston Ssd 1.92tb Sata3 2.5 560/530mb/S 3d Dc450r. 🔎 | 🦈 \nVendedor Modder.cl\n\n$999.999 -> $374.490 (62,55%)    \nPRODUCTO (3)\n  \nPrecio histórico 📉    \n01/03/2022 $999.999\n25/02/2022 $374.490\n24/02/2022 $371.290",
+    "store": "Linio",
+    "marketplace": true,
+    "price": 374490,
+    "discountPct": 62.55
+  },
+  {
+    "id": "product-not-offer-mercadolibre-3m.fixture#productNotOfferMercadolibre3mFixture",
+    "text": "🔥 SRank 💥 Mercado Libre 📦⚡ Tapones De Oído Nexcare Desechables 4 Pares Cónico Anatomico. 🔎 | 🦈 \nVendedor 3M\n\n$249.999 -> $5.990 (97,6%)    \nCATEGORÍA / PRODUCTO (25)\n  \nPrecio histórico 📉    \n04/05/2022 $249.999",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 5990,
+    "discountPct": 97.6
+  },
+  {
+    "id": "product-not-offer-mercadolibre-prev-prev-price.fixture#productNotOfferMercadolibrePrevPrevPriceFixture",
+    "text": "✅ CRank Mercado Libre Set 4 Neumáticos 225/50 R17 Goodyear Efficientgrip Perfo 2. 🔎 | 🦈 \nVendedor MTC Neumaticos\n\n$1.604.230 -> $565.990 (64,72%)    \nCATEGORÍA / PRODUCTO (3)\n  \nPrecio histórico 📉    \n29/04/2022 $1.604.230\n10/04/2022 $565.990\n03/04/2022 $560.202",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 565990,
+    "discountPct": 64.72
+  },
+  {
+    "id": "product-not-offer-pivot-price-mercado-libre.fixture#productNotOfferPivotPriceMercadoLibreFixture",
+    "text": "😴 DRank 💥 Mercado Libre Departamento En Arriendo. 🔎 | 🦈 \nVendedor Blue Home\n\n$458.000 -> $451.000 (1,53%)    \nCATEGORÍA / PRODUCTO (1)\n  \nPrecio histórico 📉    \n09/06/2022 $458.000\n09/06/2022 $4.580.005.800\n10/05/2022 $459.000",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 451000,
+    "discountPct": 1.53
+  },
+  {
+    "id": "product-not-offer-prev-fake-price-ripley.fixture#productNotOfferPrevFakePriceRipleyFixture",
+    "text": "🔥 SRank Ripley Flores Pack Calzon Colaless - Burdeo. 🔎 | 🦈 \n\n$47.990 -> $3.990 (91,69%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n03/03/2022 $47.990\n27/02/2022 $3.190\n14/12/2021 $3.990",
+    "store": "Ripley",
+    "marketplace": false,
+    "price": 3990,
+    "discountPct": 91.69
+  },
+  {
+    "id": "product-not-offer-with-conditional-price#productNotOfferWithConditionalPrice",
+    "text": "😴 DRank https://www.jumbo.cl Cuisine & Co Atún Lomitos En Aceite 104 G Drenado. 🔎 | 🦈 \nVendedor Jumbo Chile\n\n$100.000 -> $129.990 (-29,99%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n13/12/2021 $100.000",
+    "store": "https://www.jumbo.cl",
+    "marketplace": false,
+    "price": 129990,
+    "discountPct": -29.99
+  },
+  {
+    "id": "product-not-offer.fixture#productNotOfferFixture",
+    "text": "😴 DRank 💥 Falabella Apple Macbook Pro 13\" M1 8gb Ram 256gb Ssd. 🔎 \nVendedor FALABELLA_CHILE\n\n$1.449.990\n$1.199.990 (17.24%) 💳   \n\nPRODUCTO",
+    "store": "Falabella",
+    "marketplace": false,
+    "price": 1199990,
+    "discountPct": 17.24
+  },
+  {
+    "id": "product-offer-abcdin-bug-pct-limit-gte-60.fixture#productOfferAbcdinBugPctLimitGte60Fixture",
+    "text": "😴 DRank 💥 Abcdin Samsung Lavadora/Secadora De 11/7 Kg Con Eco Bubble, Wd11ta046bx/Zs. 🔎 | 🦈 \n\n$375.990 -> $189.990 (49,47%)  💳  \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n06/04/2022 $375.990\n30/03/2022 $469.990\n24/03/2022 $479.990",
+    "store": "Abcdin",
+    "marketplace": false,
+    "price": 189990,
+    "discountPct": 49.47
+  },
+  {
+    "id": "product-offer-error-with-conditional-price-error-2#productOfferErrorWithConditionalPriceError2",
+    "text": "✅ CRank 💥 https://www.jumbo.cl Cuisine & Co Atún Lomitos En Aceite 104 G Drenado. 🔎 | 🦈 \nVendedor Jumbo Chile\n\n$64.990 -> $29.990 (53,85%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n13/12/2021 $64.990",
+    "store": "https://www.jumbo.cl",
+    "marketplace": false,
+    "price": 29990,
+    "discountPct": 53.85
+  },
+  {
+    "id": "product-offer-error-with-conditional-price-error#productOfferErrorWithConditionalPriceError",
+    "text": "🔥 SRank 💥 https://www.jumbo.cl Cuisine & Co Atún Lomitos En Aceite 104 G Drenado. 🔎 | 🦈 \nVendedor Jumbo Chile\n\n$1.000 -> $100 (90%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n13/12/2021 $1.000",
+    "store": "https://www.jumbo.cl",
+    "marketplace": false,
+    "price": 100,
+    "discountPct": 90
+  },
+  {
+    "id": "product-offer-error.fixture#productOfferErrorFixture",
+    "text": "🔥 SRank 💥 Wei Lenovo Servidor Intel Xeon Silver 2,1 Ghz 16 Gb Ddr4-Sdram Thinksystem S .... 🔎 \n\n$1.675.416 -> $6.870 (99%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n05/05/2021 $1.675.416\n04/05/2021 $1.680.070\n30/04/2021 $1.663.782",
+    "store": "Wei",
+    "marketplace": false,
+    "price": 6870,
+    "discountPct": 99
+  },
+  {
+    "id": "product-offer-falabella-a-b-a.fixture#productOfferFalabellaABAFixture",
+    "text": "🚨 ARank 💥 Falabella Lancome Set Rutina De Belleza LancôMe. 🔎 | 🦈 \n\n$84.990 -> $14.990 (82,36%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n27/12/2022 $84.990\n05/12/2022 $14.990",
+    "store": "Falabella",
+    "marketplace": false,
+    "price": 14990,
+    "discountPct": 82.36
+  },
+  {
+    "id": "product-offer-falabella-brand-typo.fixture#productOfferFalabellaBrandTypoFixture",
+    "text": "😴 DRank Falabella Typo Tapa Camara Computador. 🔎 | 🦈 \n\n$990 -> $6.990 (-606,06%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n11/12/2023 $990\n10/12/2023 $6.990\n10/12/2023 $6.990",
+    "store": "Falabella",
+    "marketplace": false,
+    "price": 6990,
+    "discountPct": -606.06
+  },
+  {
+    "id": "product-offer-falabella-fixser-brand.fixture#productOfferFalabellaFixserBrandFixture",
+    "text": "🚨 ARank 💥 Falabella ⚠️ Fixser Roscalata 6x2\" 10 Unidades. 🔎 | 🦈 \n\n$2.990 -> $590 (80,27%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n10/03/2022 $2.990\n06/11/2021 $2.290",
+    "store": "Falabella",
+    "marketplace": true,
+    "price": 590,
+    "discountPct": 80.27
+  },
+  {
+    "id": "product-offer-falabella-lifemax-brand.fixture#productOfferFalabellaLifemaxBrandFixture",
+    "text": "🅱️ BRank Falabella ⚠️ Generico Puerto / Pin De Carga Tablet Samsung Tab 3 T310 T311 - Lifemax. 🔎 | 🦈 \nVendedor LifeMax*\n\n$4.990 -> $1.200 (75,95%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n02/09/2022 $4.990\n26/08/2022 $1.176\n24/08/2022 $1.200",
+    "store": "Falabella",
+    "marketplace": true,
+    "price": 1200,
+    "discountPct": 75.95
+  },
+  {
+    "id": "product-offer-fashions-park-skip-image-send.fixture#productOfferFashionsParkSkipImageSendFixture",
+    "text": "✅ CRank 💥 Fashion's Park Polera Estampado Hombre Azul Piedra 🔎 | 🦈 \n\n$8.495 -> $3.000 (64,69%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n04/03/2022 $8.495\n04/03/2022 $3.500\n03/03/2022 $8.495",
+    "store": "Fashion's Park",
+    "marketplace": false,
+    "price": 3000,
+    "discountPct": 64.69
+  },
+  {
+    "id": "product-offer-good-100-units.fixture#productOfferGood100UnitsFixture",
+    "text": "✅ CRank 💥 https://www.santaisabel.cl La Preferida Jamonada Centenario Granel 🔎 \n\n$7.196 x 1kg 🔀 $3.600 x 1kg (50%)  \nPRODUCTO",
+    "store": "https://www.santaisabel.cl",
+    "marketplace": false,
+    "price": null,
+    "discountPct": 50
+  },
+  {
+    "id": "product-offer-good-2.fixture#productOfferGood2Fixture",
+    "text": "✅ CRank 💥 Falabella Nintendo Pokemon Sword Switch. 🔎 \nVendedor FALABELLA_CHILE\n\n$52.990 -> $21.990 (58,5%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n09/04/2021 $52.990\n23/03/2021 $37.090\n12/01/2021 $52.990",
+    "store": "Falabella",
+    "marketplace": false,
+    "price": 21990,
+    "discountPct": 58.5
+  },
+  {
+    "id": "product-offer-good-3.fixture#productOfferGood3Fixture",
+    "text": "✅ CRank PC Factory Samsung Smartwatch Galaxy Watch Black 42mm. 🔎 | 🦈 \n\n$265.990 -> $129.990 (51,13%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n11/05/2021 $265.990\n23/04/2021 $129.980\n23/04/2021 $265.990",
+    "store": "PC Factory",
+    "marketplace": false,
+    "price": 129990,
+    "discountPct": 51.13
+  },
+  {
+    "id": "product-offer-good-4.fixture#productOfferGood4Fixture",
+    "text": "🔥 SRank 💥 Ripley Importadora Impacto Silla De Escritorio Para Oficina Gerencial Alto Chicago. 🔎 \n\n$119.990 -> $10.790 (91,01%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n12/07/2021 $119.990\n05/07/2021 $99.990\n08/06/2021 $119.990",
+    "store": "Ripley",
+    "marketplace": false,
+    "price": 10790,
+    "discountPct": 91.01
+  },
+  {
+    "id": "product-offer-good-50pct-2prices.fixture#productOfferGood50pct2pricesFixture",
+    "text": "✅ CRank 💥 Abcdin Tuhome Vitrina Rostoc Novo Wengue. 🔎 | 🦈 \n\n$154.990 -> $76.990 (50,33%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n16/12/2021 $154.990",
+    "store": "Abcdin",
+    "marketplace": false,
+    "price": 76990,
+    "discountPct": 50.33
+  },
+  {
+    "id": "product-offer-good-ripley.fixture#productOfferGoodRipleyFixture",
+    "text": "🚨 ARank 💥 Ripley ⚠️ Generico Extractor Juguera Exprimidor Saca Jugo. 🔎 | 🦈 \n\n$46.990 -> $12.990\n$45.990 -> $6.990 (84,8%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n17/09/2021 $45.990",
+    "store": "Ripley",
+    "marketplace": true,
+    "price": 6990,
+    "discountPct": 84.8
+  },
+  {
+    "id": "product-offer-good.fixture#productOfferGoodFixture",
+    "text": "😴 DRank 💥 Falabella Sunnylife Mavic Air Maleta. 🔎 | 🦈 \nVendedor SODIMAC\n\n$49.990 -> $25.990 (48,01%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n01/05/2021 $49.990\n26/11/2020 $36.990\n19/11/2020 $49.990",
+    "store": "Falabella",
+    "marketplace": false,
+    "price": 25990,
+    "discountPct": 48.01
+  },
+  {
+    "id": "product-offer-jumbo-arg-too-many-decimals.fixture#productOfferJumboArgTooManyDecimalsFixture",
+    "text": "✅ CRank Carrefour GenÃ©Rico Lechuga Morada Kg.. 🔎 | 🦈 \n\n$390 -> $208,79 -> $179,7 (53.85%)  \nPRODUCTO / ATC (24)\n  \nPrecio histórico 📉    \n05/04/2023 $208,79\n04/04/2023 $390\n03/04/2023 $208,79",
+    "store": "Carrefour",
+    "marketplace": false,
+    "price": 179,
+    "discountPct": 53.85
+  },
+  {
+    "id": "product-offer-latam-flight.fixture#productOfferLatamFlightFixture",
+    "text": "😴 DRank Latam Vuelo Desde Santiago De Chile A Frankfurt, Alemania ( Frankfurt Intl. ) - 01/03/2023. 🔎 | 🦈 \n\n$1.011.706 -> $698.866 -> $637.882 (36.95%)  \nPRODUCTO \n  \nPrecio histórico 📉    \n16/02/2023 $698.866\n16/02/2023 $1.011.706\n16/02/2023 $698.866",
+    "store": "Latam",
+    "marketplace": false,
+    "price": 637882,
+    "discountPct": 36.95
+  },
+  {
+    "id": "product-offer-missing-in-reseller-channel.fixture#productOfferMissingInResellerChannelFixture",
+    "text": "✅ CRank 💥 Paris Nike Sandalia Negra Playscape Gs Infantil. 🔎 | 🦈 \n\n$20.990 -> $6.990 (66,7%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n05/05/2022 $20.990\n25/04/2022 $17.490\n25/04/2022 $20.990",
+    "store": "Paris",
+    "marketplace": false,
+    "price": 6990,
+    "discountPct": 66.7
+  },
+  {
+    "id": "product-offer-missing-ml.fixture#productOfferMissingMlFixture",
+    "text": "🚨 ARank Mercado Libre 📦⚡ 6 Und Axe Desodorante Marine Aerosol 150ml. 🔎 | 🦈 \nVendedor Unilever\n\n$15.540 -> $3.090 (80,12%)    \nCATEGORÍA / PRODUCTO (3)\n  \nPrecio histórico 📉    \n19/05/2022 $15.540\n18/05/2022 $12.900\n12/05/2022 $15.540",
+    "store": "Mercado Libre",
+    "marketplace": false,
+    "price": 3090,
+    "discountPct": 80.12
+  },
+  {
+    "id": "product-offer-multiple-descending-prices.fixture#productOfferMultipleDescendingPricesFixture",
+    "text": "🅱️ BRank 💥 Hites Panasonic Máquina De Afeitar Es-Sl41-S503. 🔎 | 🦈 \n\n$44.990 -> $29.990 -> $14.990 (70%)  \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n02/06/2022 $29.990\n29/05/2022 $44.990\n30/08/2021 $49.990",
+    "store": "Hites",
+    "marketplace": false,
+    "price": 14990,
+    "discountPct": 70
+  },
+  {
+    "id": "product-offer-mxn-currency.fixture#productOfferMxnCurrencyFixture",
+    "text": "🅱️ BRank 💥 Coppel Monitor Viewsonic Touch Td2430 23.6'' Vga Hdmi Dp Color. 🔎 | 🦈 \n\n$35,989 -> $8,099 -> $7,999 (77.77%)  \nPRODUCTO \n  \nPrecio histórico 📉    \n23/03/2023 $8,099\n23/03/2023 $35,989\n23/03/2023 $8,099",
+    "store": "Coppel",
+    "marketplace": false,
+    "price": 7999,
+    "discountPct": 77.77
+  },
+  {
+    "id": "product-offer-new-listing-hites.fixture#productOfferNewListingHitesFixture",
+    "text": "🚨 ARank 💥 Hites Freedom Toalla Playa Ibiza. 🔎 | 🦈 \n\n$24.990\n $4.990 (80.03%)    \n\nCATEGORÍA / PRODUCTO",
+    "store": "Hites",
+    "marketplace": false,
+    "price": 4990,
+    "discountPct": 80.03
+  },
+  {
+    "id": "product-offer-nike-error-replace.fixture#productOfferNikeErrorReplaceFixture",
+    "text": "😴 DRank 💥 Nike Tech Fleece Windrunner Talla: M - Color: - Mujer. 🔎 | 🦈 \nVendedor Nike Chile\n\n$114.990 -> $69.990 (39,13%)    \nPRODUCTO / ATC (11)\n  \nPrecio histórico 📉    \n24/05/2023 $114.990\n01/07/2022 $96.990\n07/04/2022 $92.990",
+    "store": "Nike",
+    "marketplace": false,
+    "price": 69990,
+    "discountPct": 39.13
+  },
+  {
+    "id": "product-offer-notebook-40pct-fixture#productOfferNotebook40pctFixture",
+    "text": "😴 DRank 💥 Linio Hp Notebook Gamer Intel Core I7, W10, 12gb, Ssd 512gb, Rtx 2060 De 16\" Fhd 60hz. 🔎 | 🦈 \nVendedor falabella\n\n$899.990 -> $468.990 (47,89%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n14/06/2021 $899.990\n05/03/2021 $799.990\n03/03/2021 $899.990",
+    "store": "Linio",
+    "marketplace": false,
+    "price": 468990,
+    "discountPct": 47.89
+  },
+  {
+    "id": "product-offer-paris-mkp-cafetera.fixture#productOfferParisMkpCafeteraFixture",
+    "text": "🅱️ BRank 💥 Paris ⚠️ Delonghi Cafetera De Longhi Eletta Ecam 44.660b. 🔎 | 🦈 \nVendedor Kitchen Center\n\n$1.199.000 -> $329.990 (72,48%)  💳  \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n11/10/2023 $1.199.000\n05/10/2023 $636.990\n05/10/2023 $1.199.000",
+    "store": "Paris",
+    "marketplace": true,
+    "price": 329990,
+    "discountPct": 72.48
+  },
+  {
+    "id": "product-offer-paris.fixture#productOfferParisFixture",
+    "text": "😴 DRank 💥 Paris Alaniz Home Marley 3c Velvet. 🔎 | 🦈 \n\n$759.990 -> $699.990\n$379.990 -> $209.990 (44,74%)  💳  \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n20/01/2022 $379.990\n20/01/2022 $759.990\n13/01/2022 $379.990",
+    "store": "Paris",
+    "marketplace": false,
+    "price": 209990,
+    "discountPct": 44.74
+  },
+  {
+    "id": "product-offer-pc-factory-missing-alert.fixture#productOfferPcFactoryMissingAlertFixture",
+    "text": "🔥 SRank 💥 PC Factory Apple Ipad Air 10,9\" (5a Generación, Wi‑Fi, 64gb, M1) - Estelar. 🔎 | 🦈 \n\n$630.490 -> $599.990 -> $59.990 (90.49%)  \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n09/11/2022 $599.990\n08/11/2022 $630.490\n08/11/2022 $589.990",
+    "store": "PC Factory",
+    "marketplace": false,
+    "price": 59990,
+    "discountPct": 90.49
+  },
+  {
+    "id": "product-offer-prev-price-error.fixture#productOfferPrevPriceErrorFixture",
+    "text": "✅ CRank Wei Lenovo Servidor Intel Xeon Silver 2,1 Ghz 16 Gb Ddr4-Sdram Thinksystem S .... 🔎 \n\n$500.000 -> $250.000 (50%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n13/05/2021 $500.000\n13/05/2021 $1.680.070\n11/05/2021 $1.649.820",
+    "store": "Wei",
+    "marketplace": false,
+    "price": 250000,
+    "discountPct": 50
+  },
+  {
+    "id": "product-offer-re-listed-hites.fixture#productOfferReListedHitesFixture",
+    "text": "✅ CRank 💥 Hites Topsis Polera Niña. 🔎 | 🦈 \n\n$1.990 -> $990 (50,25%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n11/03/2022 $1.990\n28/01/2022 $2.490\n05/01/2022 $3.990",
+    "store": "Hites",
+    "marketplace": false,
+    "price": 990,
+    "discountPct": 50.25
+  },
+  {
+    "id": "product-offer-repeated-ripley.fixture#productOfferRepeatedRipleyFixture",
+    "text": "😴 DRank 💥 Ripley Paola Yancovic Joya Escultura Cuarzo Fuerza Cuadrada Artista. 🔎 \n\n$49.990 -> $29.990 (40,01%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n09/05/2021 $49.990\n04/02/2021 $29.990\n08/12/2020 $29.990",
+    "store": "Ripley",
+    "marketplace": false,
+    "price": 29990,
+    "discountPct": 40.01
+  },
+  {
+    "id": "product-offer-ripley-used-clothes.fixture#productOfferRipleyUsedClothesFixture",
+    "text": "😴 DRank 💥 Ripley ⚠️ Vestua Vestido Esprit S - Azul. 🔎 | 🦈 \n\n$14.590 -> $8.754 (40%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n24/03/2022 $14.590",
+    "store": "Ripley",
+    "marketplace": true,
+    "price": 8754,
+    "discountPct": 40
+  },
+  {
+    "id": "product-offer-same-name-brand-sellername.fixture#productOfferSameNameBrandSellernameFixture",
+    "text": "✅ CRank 💥 Trial Chaqueta Formal Emerald. 🔎 | 🦈 \nVendedor Trial Chile\n\n$189.900 -> $94.950 -> $75.960 (60%)  \nPRODUCTO / ATC (4)\n  \nPrecio histórico 📉    \n06/11/2021 $94.950\n07/09/2021 $189.900\n07/09/2021 $151.920",
+    "store": "Trial",
+    "marketplace": false,
+    "price": 75960,
+    "discountPct": 60
+  },
+  {
+    "id": "product-offer-single-unit#productOfferSingleUnit",
+    "text": "😴 DRank Tottus Sandia. 🔎 | 🦈 \n\n$8.990 -> $3.490 (12,53%)  💳  \nPRODUCTO \n  \nPrecio histórico 📉    \n18/01/2022 $8.990\n18/01/2022 $3.590\n17/01/2022 $3.192",
+    "store": "Tottus",
+    "marketplace": false,
+    "price": 3490,
+    "discountPct": 12.53
+  },
+  {
+    "id": "product-offer-tecno-category.fixture#productOfferTecnoCategoryFixture",
+    "text": "😴 DRank 💥 Lider Jbl Audífonos Gamer Quantum 400. 🔎 | 🦈 \n\n$109.990 -> $65.990 (40%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n02/02/2022 $109.990\n24/01/2022 $98.990\n18/01/2022 $69.990",
+    "store": "Lider",
+    "marketplace": false,
+    "price": 65990,
+    "discountPct": 40
+  },
+  {
+    "id": "product-offer-too-many-similar-prices-easy-cl.fixture#productOfferTooManySimilarPricesEasyClFixture",
+    "text": "✅ CRank Easy Cic Cama Europea 1.5 Plazas Excellence Plus + Set Olmo. 🔎 | 🦈 \n\n$489.990 -> $179.990 (63,27%)    \nPRODUCTO / ATC (48)\n  \nPrecio histórico 📉    \n05/12/2023 $489.990\n01/12/2023 $169.990\n01/12/2023 $489.990",
+    "store": "Easy",
+    "marketplace": false,
+    "price": 179990,
+    "discountPct": 63.27
+  },
+  {
+    "id": "product-offer-using-prevs-prices-ripley.fixture#productOfferUsingPrevsPricesRipleyFixture",
+    "text": "🚨 ARank Ripley ⚠️ Maxima Desing Pouf Zoe Con Baúl Máxima Design 50x60x60 Calipso -. 🔎 | 🦈 \n\n$199.990 -> $79.990 (81%)    \nCATEGORÍA / PRODUCTO \n  \nPrecio histórico 📉    \n10/01/2022 $199.990\n24/11/2021 $79.990\n06/11/2021 $99.990",
+    "store": "Ripley",
+    "marketplace": true,
+    "price": 79990,
+    "discountPct": 81
+  },
+  {
+    "id": "product-paris-no-img.fixture#productParisNoImgFixture",
+    "text": "😴 DRank 💥 Paris ⚠️ Reloj Casio Vintage Transparente F-91ws-4 🔎 | 🦈 \n\n$51.650\n$30.990 (40%)    \n\nPRODUCTO",
+    "store": "Paris",
+    "marketplace": true,
+    "price": 30990,
+    "discountPct": 40
+  },
+  {
+    "id": "product-paris-tire-fake-price.fixture#productParisTireFakePriceFixture",
+    "text": "🅱️ BRank Paris ⚠️ Neumático Dunlop Grandtrek At5 225/70 R16 103t. 🔎 | 🦈 \n\n$650.517 -> $177.700 (72,68%)    \nPRODUCTO \n  \nPrecio histórico 📉    \n01/05/2023 $650.517\n06/04/2023 $176.300\n04/04/2023 $362.989",
+    "store": "Paris",
+    "marketplace": true,
+    "price": 177700,
+    "discountPct": 72.68
+  },
+  {
+    "id": "product-ripley-not-offer-pivot-price.fixture#productRipleyNotOfferPivotPriceFixture",
+    "text": "😴 DRank Ripley Loven Aspiradora Trapeadora StøVsuger Pro. 🔎 | 🦈 \nVendedor Shop Ecsa\n\n$79.990 -> $79.990 ()  💳  \nPRODUCTO \n  \nPrecio histórico 📉    \n08/11/2022 $299.990\n08/11/2022 $79.990\n08/11/2022 $79.990",
+    "store": "Ripley",
+    "marketplace": false,
+    "price": 79990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-same-prev-price-new-conditional-price.fixture#productSamePrevPriceNewConditionalPriceFixture",
+    "text": "😴 DRank 💥 Unimarc Sahne Nuss Chocolate De Leche Con Almendras 90 G. 🔎 | 🦈 \n\n$1.540 -> $990 (35,71%)    \n$1.540 🔀 (req. 5) $945 (38,64%) \nPRODUCTO / ATC (194)\n  \nPrecio histórico 📉    \n18/01/2022 $1.540",
+    "store": "Unimarc",
+    "marketplace": false,
+    "price": 945,
+    "discountPct": 38.64
+  },
+  {
+    "id": "product-should-not-send-new-stock-alert.fixture#productShouldNotSendNewStockAlertFixture",
+    "text": "😴 DRank Nike Renew Run 2 Talla: 6 - Color:. 🔎 | 🦈 \nVendedor Nike Chile\n\n$72.990\n$72.990 (0%)    \n\nPRODUCTO / ATC (20)",
+    "store": "Nike",
+    "marketplace": false,
+    "price": 72990,
+    "discountPct": 0
+  },
+  {
+    "id": "product-with-child-new-stock.fixture#productWithChildNewStockFixture",
+    "text": "😴 DRank Nike Jordan \"\"Bayou Boys\"\". 🔎 | 🦈 \nVendedor Nike Chile\n\n$44.990\n$44.990 (0%)    \n\nPRODUCTO / ATC (95)",
+    "store": "Nike",
+    "marketplace": false,
+    "price": 44990,
+    "discountPct": 0
+  }
+]

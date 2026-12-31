@@ -194,9 +194,9 @@ public final class TelegramQRCodeWriter {
       centerDrawable.setBounds(imageX, imageX, imageX + imageSize, imageX + imageSize);
       centerDrawable.draw(canvas);
     } else {
-      Bitmap icon = SvgHelper.getBitmap(readRes(R.raw.qr_logo), imageSize, imageSize, false);
-      canvas.drawBitmap(icon, imageX, imageX, null);
-      icon.recycle();
+      Drawable icon = ApplicationLoader.applicationContext.getResources().getDrawable(R.drawable.shark_disc); // OfertasShark
+      icon.setBounds(imageX, imageX, imageX + imageSize, imageX + imageSize);
+      icon.draw(canvas);
     }
 
     canvas.setBitmap(null);

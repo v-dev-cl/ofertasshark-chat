@@ -4779,8 +4779,14 @@ public class LocaleController {
         return localizationInternal.getByResName(key);
     }
 
+    // OfertasShark: Telegram's servers send texts too, so the ones that name this app are replaced on the way out.
     @Nullable
     private String getStringV2(String key, @StringRes int stringRes, String fallback) {
+        return cl.ofertasshark.chat.ui.OwnTexts.of(stringRes, getTelegramString(key, stringRes, fallback));
+    }
+
+    @Nullable
+    private String getTelegramString(String key, @StringRes int stringRes, String fallback) {
         final Context context = ApplicationLoader.applicationContext;
         String value;
 

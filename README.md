@@ -1,46 +1,34 @@
-## Telegram messenger for Android
+# OfertasShark Chat
 
-[Telegram](https://telegram.org) is a messaging app with a focus on speed and security. It’s superfast, simple and free.
-This repo contains the official source code for [Telegram App for Android](https://play.google.com/store/apps/details?id=org.telegram.messenger).
+App de Android **no oficial** que usa la API de Telegram, hecha a partir de [Telegram para Android](https://github.com/TelegramMessenger/Telegram-Android) 13.4.6. No tiene relación con Telegram.
 
-## Creating your Telegram Application
+Agrega una cosa: **Filtros**. En cada canal de alertas de [OfertasShark](https://www.ofertasshark.cl) eliges cuáles suenan, según descuento, precio, tienda o palabras. Las demás llegan sin sonido o no se notifican. El filtro funciona en el teléfono: no nos envía tus mensajes, tu número ni tus filtros.
 
-We welcome all developers to use our API and source code to create applications on our platform.
-There are several things we require from **all developers** for the moment.
+**Descargar:** el archivo `.apk` de [la última versión](https://github.com/v-dev-cl/ofertasshark-chat/releases/latest). Necesita Android 6 o más nuevo, 64 bits y servicios de Google.
 
-1. [**Obtain your own api_id**](https://core.telegram.org/api/obtaining_api_id) for your application.
-2. Please **do not** use the name Telegram for your app — or make sure your users understand that it is unofficial.
-3. Kindly **do not** use our standard logo (white paper plane in a blue circle) as your app's logo.
-3. Please study our [**security guidelines**](https://core.telegram.org/mtproto/security_guidelines) and take good care of your users' data and privacy.
-4. Please remember to publish **your** code too in order to comply with the licences.
+**Un problema o una sugerencia:** abre un [issue](https://github.com/v-dev-cl/ofertasshark-chat/issues).
 
-### API, Protocol documentation
+## In English
 
-Telegram API manuals: https://core.telegram.org/api
+An **unofficial** Android app that uses the Telegram API, based on Telegram for Android 13.4.6 and not affiliated with Telegram. It adds one screen, "Filtros", that decides per channel which deal alerts of OfertasShark make a sound. Filtering happens on the phone.
 
-MTproto protocol manuals: https://core.telegram.org/mtproto
+### Build it
 
-### Compilation Guide
+You need Linux with Docker, about 40 GB of disk, [your own API ID](https://core.telegram.org/api/obtaining_api_id) and your own Firebase project.
 
-**Note**: In order to support [reproducible builds](https://core.telegram.org/reproducible-builds), this repo contains dummy release.keystore,  google-services.json and filled variables inside BuildVars.java. Before publishing your own APKs please make sure to replace all these files with your own.
-
-You will require Android Studio 2025.1.4, Android NDK 27.2.12479018 and Android SDK 36.
-
-1. Clone the Telegram source code with its submodules:
+1. Clone with `git clone --recursive --shallow-submodules`.
+2. Build the image, from the repo's folder:
    ```bash
-   git clone --recursive --shallow-submodules https://github.com/DrKLO/Telegram.git Telegram
+   docker build -t tg-android-build:13.4.6 .
+   docker build -t ofertasshark-chat-build:13.4.6 tools
    ```
-   In case you forgot the `--recursive` flag, change to the `Telegram` directory and run:
-   ```bash
-   git submodule init && git submodule update --init --recursive --depth=1
-   ```
-2. Copy your release.keystore into TMessagesProj/config
-3. Fill out RELEASE_KEY_PASSWORD, RELEASE_KEY_ALIAS, RELEASE_STORE_PASSWORD in gradle.properties to access your  release.keystore
-4.  Go to https://console.firebase.google.com/, create two android apps with application IDs org.telegram.messenger and org.telegram.messenger.beta, turn on firebase messaging and download google-services.json, which should be copied to the same folder as TMessagesProj.
-5. Open the project in the Studio (note that it should be opened, NOT imported).
-6. Fill out values in TMessagesProj/src/main/java/org/telegram/messenger/BuildVars.java – there’s a link for each of the variables showing where and which data to obtain.
-7. You are ready to compile Telegram.
+3. In `~/.config/ofertasshark-chat/`, create `secrets.properties` with the lines `API_ID=…` and `API_HASH=…`, `google-services.json` from a Firebase project with the Android apps `cl.ofertasshark.chat` and `cl.ofertasshark.chat.beta`, and `forbidden-api-ids`, which may be empty: API IDs that this app must never use, one per line. If you share your build, change the name, the icon and the package (`APP_PACKAGE` in `gradle.properties`).
+4. `tools/build.sh` writes a debug build to `out/`. `tools/build.sh release` writes a release, signed with the key that `tools/make_key.sh` creates. That script also keeps a copy of the key in Google Secret Manager, in the project named in the file `key-project` of the same folder. `tools/build.sh --placeholder` needs no accounts, but that app cannot log in.
 
-### Localization
+### What is ours
 
-We moved all translations to https://translations.telegram.org/en/android/. Please use it.
+Our own files are in `TMessagesProj/src/main/java/cl/ofertasshark/` (tests in `TMessagesProj/src/test/java/cl/ofertasshark/`) and `tools/`. Our changes to Telegram's files date from December 2026, are marked with `OfertasShark` where the format allows comments, and are all in this repo's commits on top of Telegram's [`4a0740d`](https://github.com/TelegramMessenger/Telegram-Android/commit/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7). Telegram's own README is [README-Telegram.md](README-Telegram.md).
+
+## Licencia
+
+GNU GPL v2 o posterior, igual que Telegram para Android. Ver [LICENSE](LICENSE).

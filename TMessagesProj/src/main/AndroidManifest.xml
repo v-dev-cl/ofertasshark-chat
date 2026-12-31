@@ -478,6 +478,12 @@
             android:exported="false"
             tools:targetApi="29" />
 
+        <!-- OfertasShark: a match waits up to 1.5 seconds before it rings. -->
+        <service
+            android:name="cl.ofertasshark.chat.notify.RingWaitService"
+            android:exported="false"
+            android:foregroundServiceType="shortService" />
+
         <service
             android:name=".AuthenticatorService"
             android:exported="true"

@@ -31,6 +31,9 @@ import android.util.SparseIntArray;
 import androidx.annotation.UiThread;
 import androidx.collection.LongSparseArray;
 
+import cl.ofertasshark.chat.filter.FilterStore; // OfertasShark
+import cl.ofertasshark.chat.notify.AlertNotifications; // OfertasShark
+
 import org.telegram.PhoneFormat.PhoneFormat;
 import org.telegram.SQLite.SQLiteCursor;
 import org.telegram.SQLite.SQLiteDatabase;
@@ -4611,10 +4614,12 @@ public class MessagesStorage extends BaseController {
                         }
                         int count = cursor.intValue(1);
                         pushDialogs.put(did, count);
-                        if (ids.length() != 0) {
-                            ids.append(",");
+                        if (!AlertNotifications.dropsAlerts(currentAccount, did)) { // OfertasShark: its matches come from addUnseen
+                            if (ids.length() != 0) {
+                                ids.append(",");
+                            }
+                            ids.append(did);
                         }
-                        ids.append(did);
                         if (DialogObject.isEncryptedDialog(did)) {
                             int encryptedChatId = DialogObject.getEncryptedChatId(did);
                             if (!encryptedChatIds.contains(encryptedChatId)) {
@@ -4642,6 +4647,10 @@ public class MessagesStorage extends BaseController {
                 ArrayList<TLRPC.Chat> chats = new ArrayList<>();
                 ArrayList<TLRPC.EncryptedChat> encryptedChats = new ArrayList<>();
                 int maxDate = 0;
+                final boolean sharkActive = !FilterStore.activeChannels(currentAccount).isEmpty(); // OfertasShark
+                if (sharkActive && ids.length() == 0) { // OfertasShark: the block below also loads the saved pushes
+                    ids.append(0);
+                }
                 if (ids.length() > 0) {
                     cursor = database.queryFinalized("SELECT read_state, data, send_state, mid, date, uid, replydata FROM messages_v2 WHERE rowid IN (SELECT rowid FROM messages_v2 WHERE uid IN (" + ids.toString() + ") AND out = 0 AND read_state IN(0,2) ORDER BY date DESC LIMIT 50) ORDER BY date DESC, mid DESC");
                     while (cursor.next()) {
@@ -4740,6 +4749,9 @@ public class MessagesStorage extends BaseController {
                     cursor.dispose();
                     cursor = null;
 
+                    if (sharkActive) { // OfertasShark
+                        getNotificationsController().getShark().addUnseen(messages, pushDialogs, chatsToLoad, database);
+                    }
                     loadReplyMessages(replyMessageOwners, dialogReplyMessagesIds, usersToLoad, chatsToLoad, 0);
 
                     if (!encryptedChatIds.isEmpty()) {
