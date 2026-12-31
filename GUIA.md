@@ -31,7 +31,6 @@ OfertasShark Chat es Telegram con un filtro: en cada canal eliges qué alertas s
 - Es una app no oficial. No nos envía tus mensajes, tu número ni tus filtros, y [su código es público](https://github.com/v-dev-cl/ofertasshark-chat).
 - Telegram dice que pone en observación a todas las cuentas que entran con apps no oficiales, para evitar abusos como el spam. El uso normal está permitido.
 - Si llegan varias coincidencias seguidas, solo suenan 2 cada 3 minutos por canal. Las demás aparecen sin sonido. Es un límite de Telegram.
-- Los videomensajes (los videos redondos) pueden verse congelados o en negro. Si te pasa, cuéntanos.
 - Telegram Premium se compra en la app oficial.
 - Las versiones nuevas se instalan encima: no pierdes la sesión ni los filtros.
 
