@@ -1,6 +1,6 @@
 # OfertasShark Chat
 
-App de Android **no oficial** que usa la API de Telegram, hecha a partir de [Telegram para Android](https://github.com/TelegramMessenger/Telegram-Android) 13.4.6. No tiene relación con Telegram.
+App de Android **no oficial** que usa la API de Telegram, hecha a partir de [Telegram para Android](https://github.com/TelegramMessenger/Telegram-Android) 13.5.0. No tiene relación con Telegram.
 
 Agrega una cosa: **Filtros**. En cada canal de alertas de [OfertasShark](https://www.ofertasshark.cl) eliges cuáles suenan, según descuento, precio, tienda o palabras. Las demás llegan sin sonido o no se notifican. El filtro funciona en el teléfono: no nos envía tus mensajes, tu número ni tus filtros.
 
@@ -10,7 +10,7 @@ Agrega una cosa: **Filtros**. En cada canal de alertas de [OfertasShark](https:/
 
 ## In English
 
-An **unofficial** Android app that uses the Telegram API, based on Telegram for Android 13.4.6 and not affiliated with Telegram. It adds one screen, "Filtros", that decides per channel which deal alerts of OfertasShark make a sound. Filtering happens on the phone.
+An **unofficial** Android app that uses the Telegram API, based on Telegram for Android 13.5.0 and not affiliated with Telegram. It adds one screen, "Filtros", that decides per channel which deal alerts of OfertasShark make a sound. Filtering happens on the phone.
 
 ### Build it
 
@@ -27,7 +27,7 @@ You need Linux with Docker, about 40 GB of disk, [your own API ID](https://core.
 
 ### What is ours
 
-Our own files are in `TMessagesProj/src/main/java/cl/ofertasshark/` (tests in `TMessagesProj/src/test/java/cl/ofertasshark/`) and `tools/`. Our changes to Telegram's files date from December 2026, are marked with `OfertasShark` where the format allows comments, and are all in this repo's commits on top of Telegram's [`4a0740d`](https://github.com/TelegramMessenger/Telegram-Android/commit/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7). Telegram's own README is [README-Telegram.md](README-Telegram.md).
+Our own files are in `TMessagesProj/src/main/java/cl/ofertasshark/` (tests in `TMessagesProj/src/test/java/cl/ofertasshark/`) and `tools/`. Our changes to Telegram's files date from December 2026, are marked with `OfertasShark` where the format allows comments, and are all in this repo's commits on top of Telegram's [`6121048`](https://github.com/TelegramMessenger/Telegram-Android/commit/6121048fa20114a8a44534ffad0758a5587be63d). Telegram's own README is [README-Telegram.md](README-Telegram.md).
 
 ## Licencia
 

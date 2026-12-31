@@ -15,6 +15,7 @@ import org.telegram.messenger.MessageObject;
 import org.telegram.messenger.MessagesController;
 import org.telegram.messenger.support.LongSparseIntArray;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tlgen.TLGen_Peer_peerChannel;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -254,7 +255,7 @@ public final class AlertNotifications {
         message.date = match.date;
         message.message = match.text;
         message.dialog_id = dialogId;
-        message.peer_id = new TLRPC.TL_peerChannel();
+        message.peer_id = new TLGen_Peer_peerChannel();
         message.peer_id.channel_id = -dialogId;
         message.from_id = message.peer_id;
         message.post = true;

@@ -17,6 +17,10 @@ public final class OwnTexts {
             R.string.VoipNeedMicCameraPermissionWithHint, R.string.VoipNeedCameraPermission,
             R.string.NotificationHiddenName, R.string.NotificationHiddenChatName, R.string.UpdateAppAlert,
             R.string.AppUpdate, R.string.AppLocked, R.string.StorageUsageTelegram, R.string.StorageUsageTelegramLess,
+            // the SIM check of 13.5.0
+            R.string.SimBindText, R.string.SimBindSecondaryText, R.string.SimBindWaitingSms, R.string.SimBindSuggestText,
+            R.string.SimBindStrongPrimary, R.string.SimBindPermissionText, R.string.SimLoginPermission,
+            R.string.SimLoginUnsupported,
             // every text that starts with "Permission"; OwnTextsTest finds a missing one
             R.string.PermissionStorageWithHint, R.string.PermissionNoAudioWithHint,
             R.string.PermissionNoBluetoothWithHint, R.string.PermissionNoAudioVideoWithHint,

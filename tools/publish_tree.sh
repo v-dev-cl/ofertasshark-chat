@@ -7,7 +7,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-BASE=4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7
+BASE=6121048fa20114a8a44534ffad0758a5587be63d
 CONF=${OFERTASSHARK_CHAT_CONF:-$HOME/.config/ofertasshark-chat}
 KEYS=${OFERTASSHARK_CHAT_KEYS:-$CONF}
 SOURCE=${PUBLISH_SOURCE:-HEAD}
@@ -60,7 +60,10 @@ if ((found)); then echo "Nothing written." >&2; exit 1; fi
 version=$(git show "$tree:gradle.properties" | sed -n 's/^APP_VERSION_NAME=//p')-$((10#$(git show "$tree:gradle.properties" | sed -n 's/^APP_VERSION_CODE=.*\(..\)$/\1/p')))
 export GIT_AUTHOR_NAME=OfertasShark GIT_AUTHOR_EMAIL=12749264+v-dev-cl@users.noreply.github.com TZ=UTC
 export GIT_COMMITTER_NAME=$GIT_AUTHOR_NAME GIT_COMMITTER_EMAIL=$GIT_AUTHOR_EMAIL
-commit=$(git commit-tree "$tree" -p "$parent" -m "OfertasShark Chat $version" \
+parents=(-p "$parent")
+# a later version on a newer Telegram: a merge, so that both histories show
+git merge-base --is-ancestor "$BASE" "$parent" || parents+=(-p "$BASE")
+commit=$(git commit-tree "$tree" "${parents[@]}" -m "OfertasShark Chat $version" \
   -m "Filters per channel for deal alerts, on top of Telegram for Android ${version%-*}. Unofficial app." \
   -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
 git update-ref "refs/heads/$BRANCH" "$commit"
